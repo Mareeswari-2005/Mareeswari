@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mareeswari C | Web Developer Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">Mareeswari C</a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Mareeswari C</h1>
+                <h2>Aspiring Web Developer</h2>
+                <p>Final-year Computer Science student with a passion for creating user-friendly web solutions. Proficient in modern web technologies and eager to apply my skills in a professional environment.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="about">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          I am a final-year Computer Science student with a CGPA of 8.5, proficient in HTML, CSS, JavaScript, Node.js, and MongoDB, with moderate knowledge in Java. I am passionate about developing user-friendly web solutions and eager to apply my skills in a professional environment.
+        </p>
+        <p>
+          My strong analytical mindset, attention to detail, and enthusiasm for learning new technologies drive my ambition to grow as a web developer.
+        </p>
+        <p>
+          I have completed an internship as a Web Development Intern at Neura Global, where I gained practical experience in building and maintaining web applications.
+        </p>
+        <a href="#contact" class="btn">Get In Touch</a>
+      </div>
+
+      <div class="about-image">
+        <img src="photograpg.jpeg" alt="Mareeswari C">
+        <p class="photo-caption"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <section id="skills" style="background-color: #f5f7fa;">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+
+                        <span class="skill-tag">Firebase</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="projects">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <!-- Bus Attendance System Project -->
+            <div class="project-card" onclick="openProject('bus-attendance')">
+                <div class="project-img">
+                    <img  class="attendance-logo"src="images/attendence.webp">
+                </div>
+                <div class="project-content">
+                    <h3>Bus Attendance System</h3>
+                    <p>Developed a web-based application to manage daily student attendance for college buses. The system allows staff to mark attendance. Attendance data is stored in Firebase in real-time, and we can take printouts of it.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">HTML</span>
+                        <span class="project-tag">CSS</span>
+                        <span class="project-tag">JavaScript</span>
+                        <span class="project-tag">Firebase</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-btn" onclick="event.stopPropagation(); openProjectDemo('bus-attendance')">
+                            <i class="fas fa-external-link-alt"></i>
+                            View Project
+                        </button>
+                        <button class="project-btn secondary" onclick="event.stopPropagation(); openProjectCode('sara')">
+                            <i class="fab fa-github"></i>
+                            View Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SARA Project -->
+            <div class="project-card" onclick="openProject('sara')">
+                <div class="project-img">
+                    <img class="sara-logo" src="images/logo.jpeg">
+                </div>
+                <div class="project-content">
+                    <h3>SARA - Smart Road Assistance</h3>
+                    <p>Developed a full-stack web application enabling mechanics to register their shops and users to locate nearby assistance via geolocation. Implemented contact features including direct calls, location mapping, and WhatsApp integration.</p>
+                    <div class="project-tags">
+                        <span class="project-tag">Node.js</span>
+                        <span class="project-tag">Express.js</span>
+                        <span class="project-tag">MongoDB</span>
+                        <span class="project-tag">JavaScript</span>
+                    </div>
+                    <div class="project-actions">
+                        <button class="project-btn" onclick="event.stopPropagation(); openProjectDemo('sara')">
+                            <i class="fas fa-external-link-alt"></i>
+                            View project
+                        </button>
+                        <button class="project-btn secondary" onclick="event.stopPropagation(); openProjectCode('sara')">
+                            <i class="fab fa-github"></i>
+                            View Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="education" style="background-color: #f5f7fa;">
+        <div class="container">
+            <h2 class="section-title">Education & Achievements</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>BE Computer Science</h3>
+                        <p>Sree Sowdambika College of Engineering, Aruppukottai | 2022-2026</p>
+                        <p>CGPA: 8.5</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>HSC</h3>
+                        <p>Saliar Mahajana Higher Secondary School, Aruppukottai | 2022</p>
+                        <p>Percentage: 85.6%</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>SSLC</h3>
+                        <p>Saliar Mahajana Higher Secondary School, Aruppukottai | 2020</p>
+                        <p>Percentage: 84.6%</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 80px;">
+                <h3 style="text-align: center; margin-bottom: 30px;">Achievements</h3>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-trophy"></i> Academic</h3>
+                        <p>Ranked 1st in third year of B.E program based on overall academic performance</p>
+                    </div>
+                    <div class="skill-category">
+                        <h3><i class="fas fa-medal"></i> Competitions</h3>
+                        <p>Got second prize in web designing competition at SBK college (Bytewars-cs)</p>
+                        <p>Got first prize in poster design competition at AAA college of engineering (Techfusion-2k24)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me for any opportunities or collaborations!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>mareeswarichandrasekar@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>9025953795</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Aruppukottai</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/mareeswari19" class="social-link" target="_blank">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Mareeswari-2005" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-control" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Mareeswari C. All Rights Reserved.</p>
+        </div>
+    </footer>
+<script src="script.js"></script>
+ 
+</body>
+</html>
